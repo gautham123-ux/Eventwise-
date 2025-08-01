@@ -1,0 +1,45 @@
+.login {
+  font-family: "Rubik", sans-serif;
+  background-color: #f4f4f4;
+  min-height: 100vh;
+}
+.login-form {
+  background-color: white;
+  border-radius: 10px;
+}
+.login-heading {
+  color: #252525;
+}
+.btn-login {
+  background-color: #252525;
+  color: white;
+  width: 100%;
+  border-radius: 20px;
+}
+.btn-login:hover {
+  background-color: black;
+  color: white;
+}
+.login-form-control {
+  color: #cdcdcd;
+  font-size: 14px;
+  border-radius: 20px;
+  border: 1px solid #cdcdcd;
+}
+.login-form-control:focus {
+  border: 1px solid #252525;
+  box-shadow: none;
+  transition: ease-in-out 0.5ms;
+}
+.login-img {
+  background-image: url("https://images.unsplash.com/photo-1603910234616-3b5f4a6be2b4?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  background-size: contain;
+}
+.blur {
+  height: 100%;
+  width: 100%;
+  background: rgba(255, 255, 255, 0);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(15.5px);
+  -webkit-backdrop-filter: blur(10.5px);
+}

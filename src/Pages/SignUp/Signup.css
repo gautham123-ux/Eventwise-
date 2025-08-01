@@ -1,0 +1,9 @@
+.signup {
+  font-family: "Rubik", sans-serif;
+  background-color: #f4f4f4;
+  min-height: 100vh;
+}
+.signup-form {
+  background-color: white;
+  border-radius: 10px;
+}

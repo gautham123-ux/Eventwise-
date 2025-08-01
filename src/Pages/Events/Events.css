@@ -1,0 +1,40 @@
+
+
+.event-image {
+  position: relative;
+  border-radius: 20px;
+  /* Ensure the parent container is positioned */
+}
+
+.event-image p {
+  position: absolute; /* Position the text absolutely */
+  top: 0; /* Adjust as needed */
+  left: 0; /* Adjust as needed */
+  z-index: 1; /* Place the text above the image */
+  color: white; /* Example text color */
+  background-color: #252525; /* Example background color */
+  border-radius: 20px;
+}
+.closed{
+  background-color:#888888 !important; /* Example background color */
+
+}
+.card-event {
+  border-radius: 20px;
+}
+.card-event:hover{
+  background-color:#f0f0f0
+
+}
+.image-event {
+  height: auto;
+  width: 100%;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.text {
+  margin: 5px;
+  overflow: hidden;
+  white-space: nowrap; /* Optional: Prevents text from wrapping */
+  text-overflow: ellipsis; /* Optional: Adds an ellipsis (...) to indicate truncated text */
+}

@@ -1,0 +1,38 @@
+.ratings {
+    font-size: 24px;
+    margin-right: 5px;
+    cursor: pointer;
+    color: antiquewhite;
+  }
+  
+  .ratings:hover {
+    color: gold;
+  }
+  
+  .highlighted {
+    color: gold;
+  }
+  
+  .btn-review {
+    background-color: #252525;
+    color: white;
+    width: 50%;
+    border-radius: 10px;
+    border: none;
+  }
+  .btn-review:hover {
+    background-color: black;
+    color: white;
+  }
+  .review-form-control {
+    font-size: 14px;
+    border: 1px solid #cdcdcd;
+    width: 100%;
+    border-radius: 10px;
+    padding: 10px;
+  }
+  .review-form-control:focus,.review-form-control::selection {
+    border: 1px solid #939393;
+    box-shadow: none;
+    transition: ease-in-out 0.5ms;
+  }
